@@ -1,0 +1,12 @@
+# GitHub Pages serves only the static corporate landing page.
+# The PHP studio and workshop remain available for a separate server deployment.
+exclude:
+  - app
+  - bin
+  - content
+  - deploy
+  - public
+  - tests
+  - var
+  - README.md
+  - CONTRIBUTING.md
